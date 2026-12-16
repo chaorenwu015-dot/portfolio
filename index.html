@@ -735,6 +735,25 @@ html.portfolio-navigating { scroll-behavior:auto!important;scroll-snap-type:none
  .cibs-details>summary span { font-size:9px;letter-spacing:0; }
 }
 
+
+/* Content subheadings are two pixels larger than their associated body copy. */
+#work { --work-copy-font-size:14px; }
+#work :is(.writing-prose-section,.space-case-copy,.design-copy,.space-conclusion,.photo-note,.ninja-film-caption,.gaoqing-film,.gaoqing-additional-film,.bauhaus-editorial,.macaron-editorial) h5,
+#work .urban-concept h4 { font-size:calc(var(--work-copy-font-size) + 2px); }
+#work .urban-concept-copy h5 { font-size:calc(1em + 2px); }
+#work .urban-concept-copy h5 span { font-size:inherit; }
+#work .urban-editorial-quote h4 { font-size:calc(clamp(12px,1.4cqw,15px) + 2px); }
+#work .cibs-details { --cibs-copy-font-size:13px; }
+#work .cibs-details>summary,
+#work .cibs-episodes h6,
+#work .cibs-running-order h6,
+#work .cibs-sound h6 { font-size:calc(var(--cibs-copy-font-size) + 2px); }
+#work .cibs-sound h6:last-of-type { font-size:17px; }
+@media(max-width:700px) {
+  #work { --work-copy-font-size:13px; }
+  #work .urban-editorial-quote h4 { font-size:14px; }
+}
+
 </style></head><body><header class="portfolio-header" id="portfolio-header"><div class="portfolio-header-inner">
 <a class="portfolio-brand" href="#top" aria-label="伍永琪，返回首页">WU YONGQI</a>
 <nav class="portfolio-primary-nav" aria-label="主要内容"><a href="#expertise">专业技能</a><a href="#experience">学习与工作历程</a><a href="#work">作品·视觉探索</a><a href="#contact">联系方式</a></nav>
